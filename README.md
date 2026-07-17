@@ -1,4 +1,4 @@
-﻿### This project was completed on second semester
+﻿### This project was completed on second semester, as a software-engineer
 
 # Simple Automatic Outside Blinds Server-Client System
 
