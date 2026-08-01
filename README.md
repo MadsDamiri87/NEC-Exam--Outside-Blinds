@@ -17,6 +17,14 @@ architecture, where sensor data is transmitted via UDP to a central server. The
 system uses a layered design with a producer–consumer pattern to decouple data
 reception from processing, improving scalability and separation of concerns.
 
+## Project Scope
+
+This project was built as a focused network and control-system assignment for the NEC course. Compared to some of my other study projects, it is closer to a complete small system because the goal was clearly defined: simulate sensor input, communicate between components and control outside blinds through a JavaFX interface.
+
+The project demonstrates a distributed client/server setup using UDP for sensor data and TCP for control updates. It also includes concurrency-related structure, a producer-consumer flow, a blocking queue, service-layer decision logic, manual override rules and safety handling for wind conditions. The point was not just to make blinds move in a UI, but to demonstrate and explain sockets, protocol thinking, communication flow, threading/concurrency and separation between network, service and presentation layers.
+
+The project is still educational rather than production-ready, but the narrower scope made it possible to bring the main flow close to a working end-to-end solution.
+
 The server processes incoming data using a decision-making algorithm located in
 the service layer and controls the blinds accordingly. This ensures optimal
 comfort while maintaining safety, for example by retracting the blinds during
@@ -207,5 +215,4 @@ docs/screenshots/
 - TCP is used for reliable blind state commands to clients.
 - The service layer protects the blinds by prioritizing wind safety over manual control.
 - The project was made for a NEC exam project and focuses on networking, communication flow and layered design.
-
 
